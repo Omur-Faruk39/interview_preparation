@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weather Dashboard (Basic)</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Weather Dashboard (Basic)</h1>
+        <div class="controls">
+          <label class="small" for="city">City:</label>
+          <select id="city" aria-label="Select city"></select>
+          <button id="random">Random</button>
+        </div>
+      </header>
+
+      <div class="panel">
+        <div class="grid">
+          <div class="card" id="todayCard">
+            <div class="main-weather">
+              <div id="emoji" style="font-size: 44px">☀️</div>
+              <div>
+                <div id="cityName" style="font-weight: 700; font-size: 18px">
+                  City
+                </div>
+                <div class="meta" id="desc">Description</div>
+                <div style="height: 6px"></div>
+                <div class="big-temp" id="temp">--°C</div>
+                <div class="meta">Feels like <span id="feels">--°C</span></div>
+              </div>
+            </div>
+
+            <div style="height: 10px"></div>
+            <div class="meta">
+              Humidity: <span id="humidity">--%</span> · Wind:
+              <span id="wind">-- km/h</span>
+            </div>
+
+            <div class="forecast" id="forecast"></div>
+          </div>
+
+          <aside class="card">
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <div>
+                <div class="small">Detailed</div>
+                <div style="margin-top: 6px">
+                  <div class="meta">
+                    Pressure: <span id="pressure">-- hPa</span>
+                  </div>
+                  <div class="meta">
+                    Visibility: <span id="vis">-- km</span>
+                  </div>
+                  <div class="meta">
+                    Sunrise: <span id="sunrise">--:--</span>
+                  </div>
+                  <div class="meta">Sunset: <span id="sunset">--:--</span></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="small">Toggle units</div>
+                <div style="margin-top: 6px">
+                  <button id="toggleUnit">Show °F</button>
+                </div>
+              </div>
+
+              <div>
+                <div class="small">Data source</div>
+                <div class="meta" style="margin-top: 6px">
+                  Dummy array (local). Replace with API later.
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+        <footer>Click a city from the dropdown or press Random.</footer>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,132 @@
+:root {
+  --bg: #0f1724;
+  --panel: #0f1720;
+  --muted: #9aa6b2;
+  --text: #e6eef6;
+  --accent: #61dafb;
+  --win: #4ade80;
+  --lose: #fb7185;
+  --glass: rgba(255, 255, 255, 0.03);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, var(--bg), #071014 80%);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.choices {
+  display: flex;
+  gap: 8px;
+}
+
+button.choice {
+  padding: 12px 18px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  color: var(--text);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(2, 6, 23, 0.7);
+  transition: transform 0.08s ease, box-shadow 0.12s ease,
+    border-color 0.08s ease;
+}
+
+button.choice:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+button.choice:active {
+  transform: translateY(0);
+}
+button.choice:focus {
+  outline: 2px solid rgba(97, 218, 251, 0.18);
+  outline-offset: 3px;
+}
+
+.panel {
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), var(--panel));
+  box-shadow: 0 8px 30px rgba(2, 6, 23, 0.7);
+}
+
+.result {
+  font-weight: 700;
+  font-size: 18px;
+  margin-top: 8px;
+  color: var(--text);
+}
+
+.score {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+.small {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+#reset {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  color: var(--muted);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#reset:hover {
+  border-color: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+.result.win {
+  color: var(--win);
+}
+.result.lose {
+  color: var(--lose);
+}
+.result.tie {
+  color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 14px;
+  }
+  button.choice {
+    flex: 1;
+  }
+  .score {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

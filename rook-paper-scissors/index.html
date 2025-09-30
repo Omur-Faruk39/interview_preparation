@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Rock Paper Scissors</h1>
+
+    <p class="small">
+      Click your choice → computer generates a random choice → winner decided.
+    </p>
+
+    <div class="panel">
+      <div
+        class="choices"
+        role="group"
+        aria-label="Choose rock paper or scissors"
+      >
+        <button class="choice" data-choice="rock">🪨 Rock</button>
+        <button class="choice" data-choice="paper">📄 Paper</button>
+        <button class="choice" data-choice="scissors">✂️ Scissors</button>
+      </div>
+
+      <div class="result" id="result">Make a choice to start.</div>
+
+      <div class="score small" id="score">
+        <span id="playerScore">You: 0</span>
+        <span id="compScore">Computer: 0</span>
+        <span id="ties">Ties: 0</span>
+      </div>
+
+      <div style="margin-top: 10px">
+        <button id="reset">Reset</button>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
