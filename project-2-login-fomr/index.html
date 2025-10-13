@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ragistation Form</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "robot", "Times New Roman", Times, serif;
+      }
+
+      body {
+        background-color: #a9a9a9;
+      }
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .apply-box {
+        max-width: 600px;
+        padding: 20px;
+        background-color: white;
+        margin: 0 auto;
+        margin-top: 50px;
+        box-shadow: 4px 3px 5px rgba(1, 1, 1, 0.1);
+        border-radius: 10px;
+      }
+
+      .title-small {
+        font-size: 20px;
+      }
+
+      .form-container {
+        margin-top: 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+      }
+      .form-control {
+        display: flex;
+        flex-direction: column;
+      }
+
+      label {
+        font-size: 15px;
+        margin-bottom: 5px;
+      }
+
+      input,
+      select,
+      textarea {
+        padding: 6px 10px;
+        border: 1px solid #a9a9a9;
+        border-radius: 4px;
+        font-size: 15px;
+      }
+
+      input:focus {
+        outline-color: red;
+      }
+
+      .button-container {
+        display: flex;
+
+        justify-content: flex-end;
+        margin-top: 20px;
+      }
+      button {
+        background-color: #ff0000;
+        border: transparent solid 2px;
+        padding: 5px 10px;
+        color: white;
+        border-radius: 8px;
+        transition: 0.3s ease-in;
+      }
+      button:hover {
+        background-color: #a9a9a9;
+        border: 2px solid red;
+        color: black;
+        transition: 0.3s ease-out;
+        cursor: pointer;
+      }
+      .textarea-control {
+        grid-column: 1 / span 2;
+      }
+      .textarea-control textarea {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="apply-box">
+        <h1>Ragistation Form</h1>
+        <form action="">
+          <div class="form-container">
+            <div class="form-control">
+              <label for="first-name"> First Name </label>
+              <input
+                id="first-name"
+                name="first-name"
+                placeholder="Enter First Name..."
+              />
+            </div>
+
+            <div class="form-control">
+              <label for="last-name"> Last Name </label>
+              <input
+                id="last-name"
+                name="last-name"
+                placeholder="Enter Last Name..."
+              />
+            </div>
+
+            <div class="form-control">
+              <label for="email"> Email </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter Email..."
+              />
+            </div>
+
+            <div class="form-control">
+              <label for="job-role"> Job Role </label>
+              <select id="job-role" name="job-role">
+                <option value="">Select Job Role</option>
+                <option value="frontend">Frontend Developer</option>
+                <option value="backend">Backend Developer</option>
+                <option value="full-stack">Full Stack Developer</option>
+                <option value="ui-ux">UI UX Designer</option>
+              </select>
+            </div>
+
+            <div class="textarea-control">
+              <label for="address"> Address </label>
+              <textarea
+                id="address"
+                name="address"
+                row="4"
+                cols="50"
+                placeholder="Enter Address"
+              ></textarea>
+            </div>
+
+            <div class="form-control">
+              <label for="city"> City </label>
+              <input id="city" name="city" placeholder="Enter City Name..." />
+            </div>
+
+            <div class="form-control">
+              <label for="pincode"> Pincode </label>
+              <input
+                type="number"
+                id="pincode"
+                name="pincode"
+                placeholder="Enter Pincode Name..."
+              />
+            </div>
+
+            <div class="form-control">
+              <label for="date"> Date </label>
+              <input value="2022-01-10" type="date" id="date" name="date" />
+            </div>
+            <div class="form-control">
+              <label for="upload"> Upload Your CV </label>
+              <input type="file" id="upload" name="upload" />
+            </div>
+          </div>
+          <div class="button-container">
+            <button type="submit">Apply Now</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

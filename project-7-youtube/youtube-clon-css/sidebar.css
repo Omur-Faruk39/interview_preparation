@@ -1,0 +1,42 @@
+aside {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  top: 72px;
+  left: 0px;
+  bottom: 0px;
+  background-color: white;
+  width: 80px;
+  position: fixed;
+  z-index: 100;
+}
+
+aside img {
+  height: 20px;
+}
+
+aside p {
+  margin-top: 0px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+aside div:hover {
+  background-color: rgb(220,220,220);
+  transition: background-color 0.15s;
+}
+
+aside div {
+  cursor: pointer;
+  margin: 0px 0px 0px 0px;
+  
+
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 19px;
+  padding-bottom: 5px;
+}
